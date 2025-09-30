@@ -1,0 +1,281 @@
+  /* General reset & body style */
+* {
+    box-sizing: border-box;
+  }
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background-color: #3b4461; /* navy dark */
+    color: #2c2a3d; /* dark charcoal */
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+  /* Container for resume */
+.resume-container {
+    max-width: 900px;
+    margin: 32px auto;
+    background-color: #d9d9d9; /* light gray background */
+    position: relative;
+    padding: 0 32px 32px;
+    border-radius: 4px;
+}
+
+  /* Top navy header block */
+.top-header {
+    background-color: #3b4461;
+    text-align: center;
+    padding: 32px 0 72px;
+    color: white;
+    font-weight: 700;
+  }
+.top-header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 0.1em;
+    margin: 0 0 8px;
+  }
+.top-header p {
+    font-weight: 400;
+    font-size: 1.1rem;
+    letter-spacing: 0.07em;
+    margin: 0;
+}
+
+  /* Profile photo container overlapping the header and contact bar */
+.profile-photo-container {
+    position: absolute;
+    top: 96px; /* overlaps */
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #d9d9d9;
+    width: 150px;
+    height: 150px;
+    border: 6px solid #f1f1f1;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 0 0 4px #3b4461;
+  }
+.profile-photo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Contact info bar below the photo */
+.contact-bar {
+    margin-top: 120px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #e1e1e1;
+    font-size: 0.9rem;
+    color: #333;
+    padding: 12px 32px 24px;
+  }
+  /* Contact left & right: phone/address, email/web */
+.contact-left,
+.contact-right {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 240px;
+  }
+  /* Contact item */
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  /* Icons using inline SVG */
+  .icon-phone,
+  .icon-home,
+  .icon-email,
+  .icon-globe {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    fill: #555;
+  }
+
+  /* The arrow shapes to the profile photo */
+  .arrow-left,
+  .arrow-right {
+    position: absolute;
+    top: 148px;
+    width: 28px;
+    height: 42px;
+    background: #d9d9d9;
+    clip-path: polygon(
+      0 0,
+      100% 50%,
+      0 100%
+    );
+    box-shadow: 1px 1px 3px #bcbcbc inset;
+  }
+  .arrow-left {
+    left: calc(50% - 150px - 28px);
+    transform: scaleX(-1);
+  }
+  .arrow-right {
+    right: calc(50% - 150px - 28px);
+  }
+
+  /* Main body: two columns */
+  .main-body {
+    margin-top: 24px;
+    display: flex;
+    gap: 40px;
+    padding: 0 8px;
+  }
+  /* Left column */
+  .left-column {
+    flex: 1.1;
+  }
+  /* Right column */
+  .right-column {
+    flex: 1.4;
+    color: #2c2a3d;
+    font-size: 0.95rem;
+  }
+
+  /* Section Title style with icon and underline */
+  .section-title {
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    color: #3b4461;
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    letter-spacing: 0.03em;
+  }
+  /* Icon in section title */
+  .section-title svg {
+    width: 20px;
+    height: 20px;
+    fill: #3b4461;
+    margin-right: 10px;
+  }
+  /* Horizontal underline next to title */
+  .section-title::after {
+    content: "";
+    flex-grow: 1;
+    height: 2px;
+    background-color: #3b4461;
+    margin-left: 12px;
+    margin-bottom: 3px;
+  }
+
+  /* About me text */
+  .about-me-text {
+    line-height: 1.55;
+  }
+
+  /* Awards list */
+  .awards-list {
+    padding-left: 20px;
+    margin-top: 12px;
+  }
+  .awards-list li {
+    margin: 5px 0;
+  }
+  .awards-list li::marker {
+    content: "• ";
+    color: #3b4461;
+    font-weight: 700;
+  }
+
+  /* Skills bars container */
+  .skill {
+    margin-top: 14px;
+  }
+  .skill-label {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: #2c2a3d;
+  }
+  .skill-bar-bg {
+    height: 18px;
+    background-color: #f8f8f8;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .skill-bar-fill {
+    height: 100%;
+    background-color: #3b4461;
+    border-radius: 6px 0 0 6px;
+  }
+  /* Different skill bar widths inline style */
+
+  /* Work experience items */
+  .work-item {
+    margin-bottom: 22px;
+  }
+  .work-item strong {
+    display: block;
+  }
+  .work-item > strong:first-child {
+    font-weight: 700;
+  }
+  .work-company {
+    font-weight: 700;
+    color: #3b4461;
+    margin-bottom: 4px;
+  }
+  .work-desc {
+    color: #2c2a3d;
+    line-height: 1.4;
+  }
+
+  /* Education block */
+  .edu-item {
+    margin-bottom: 22px;
+  }
+  .edu-school {
+    font-weight: 700;
+  }
+  .edu-degree {
+    font-style: italic;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .edu-desc {
+    line-height: 1.4;
+  }
+
+  /* Responsive */
+  @media (max-width: 720px) {
+    .main-body {
+      flex-direction: column;
+    }
+    .contact-bar {
+      flex-direction: column;
+      gap: 20px;
+      padding: 12px 16px 24px;
+    }
+    .contact-left,
+    .contact-right {
+      min-width: unset;
+    }
+    .arrow-left,
+    .arrow-right {
+      display: none;
+    }
+    .profile-photo-container {
+      position: relative;
+      top: unset;
+      left: unset;
+      transform: none;
+      margin: -95px auto 16px;
+      box-shadow: 0 0 0 4px #3b4461;
+    }
+    .top-header {
+      padding-bottom: 48px;
+    }
+    .resume-container {
+      padding: 0 16px 24px;
+    }
+  }
